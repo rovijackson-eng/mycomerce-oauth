@@ -1,0 +1,46 @@
+# Render Blueprint — site público da marca My Comerce + página de retorno do TikTok
+# usada pela ferramenta interna My Comerce Mídia (Fase 1: SITE ESTÁTICO GRATUITO).
+# Não contém segredos e não precisa de variáveis de ambiente.
+# Use este arquivo na raiz do repositório PÚBLICO que hospedará o site (não no projeto principal),
+# com os arquivos do site dentro da pasta "site/" desse repositório.
+# Confira a sintaxe na primeira implantação (docs: render.com/docs/blueprint-spec).
+services:
+  - type: web
+    name: mycomerce                  # vira o endereço: https://mycomerce.onrender.com (se o nome estiver livre)
+    runtime: static
+    buildCommand: echo "site estatico, sem build"
+    staticPublishPath: ./site
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=()
+      - path: /oauth/*
+        name: Referrer-Policy
+        value: no-referrer
+      - path: /oauth/*
+        name: Cache-Control
+        value: no-store
+    # Reescritas (sem redirecionamento 3xx: o TikTok considera redirecionamento inválido na verificação).
+    routes:
+      - type: rewrite
+        source: /terms
+        destination: /terms/index.html
+      - type: rewrite
+        source: /privacy
+        destination: /privacy/index.html
+      - type: rewrite
+        source: /midia
+        destination: /midia/index.html
+      - type: rewrite
+        source: /oauth/tiktok/callback
+        destination: /oauth/tiktok/callback/index.html
