@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#120e2b">
+  <title>My Comerce Mídia — ferramenta interna de publicação do My Comerce</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="faixa">
+      <a class="marca" href="/"><img src="/assets/logo-symbol.svg" alt="" width="38" height="38"><span>My <b>Comerce</b> <small>Mídia</small></span></a>
+      <nav class="links-legais" aria-label="Documentos legais">
+        <a href="/terms">Termos de Serviço</a>
+        <a href="/privacy">Política de Privacidade</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="texto">
+    <h1>My Comerce Mídia</h1>
+    <p class="subtitulo">Ferramenta <strong>interna</strong> da equipe do My Comerce para criar vídeos curtos de divulgação da marca e publicá-los, somente após aprovação, nas contas oficiais do My Comerce no TikTok, no Facebook e no Instagram.</p>
+
+    <div class="aviso">O My Comerce Mídia <strong>não faz parte do aplicativo marketplace My Comerce</strong> e não é oferecido ao público. Ele é usado apenas pelos administradores autorizados da marca.</div>
+
+    <h2>O que a ferramenta faz</h2>
+    <ul>
+      <li>Gera vídeos verticais (9:16) com a identidade visual oficial do My Comerce, além de legendas, títulos e hashtags, a partir de informações aprovadas pela marca.</li>
+      <li>Coloca cada publicação numa fila de aprovação. <strong>Nada é publicado sem aprovação expressa e individual</strong>, para cada rede, e qualquer alteração exige nova aprovação.</li>
+      <li>Depois de aprovados, publica os vídeos nas contas oficiais da marca pelas APIs oficiais do TikTok (Login Kit e Content Posting API) e da Meta.</li>
+    </ul>
+
+    <h2>Como a ferramenta usa a conta do TikTok</h2>
+    <ul>
+      <li>A conta oficial é conectada pelo login oficial do TikTok, com as permissões <code>user.info.basic</code> e <code>video.publish</code>.</li>
+      <li>Antes de cada publicação, a ferramenta mostra a conta conectada e o administrador escolhe quem pode ver o vídeo, as interações permitidas e a divulgação de conteúdo comercial.</li>
+      <li>O vídeo só é enviado depois do consentimento explícito do administrador. O processamento no TikTok pode levar alguns minutos.</li>
+      <li>A conta pode ser desconectada a qualquer momento; as credenciais de acesso são apagadas.</li>
+    </ul>
+
+    <p>Detalhes sobre dados e responsabilidades: <a href="/terms#midia">Termos — Parte 2</a> e <a href="/privacy#midia">Privacidade — Parte 2</a>.</p>
+
+    <hr>
+    <section lang="en">
+      <h2>English</h2>
+      <p>My Comerce Mídia is an <strong>internal</strong> tool used by the My Comerce team to create short promotional videos about the brand and publish them — only after explicit, per-post approval — to the brand's official TikTok, Facebook and Instagram accounts through the official APIs (TikTok Login Kit and Content Posting API, scopes <code>user.info.basic</code> and <code>video.publish</code>). It is not part of the My Comerce marketplace app and is not offered to the public. See the <a href="/terms#en">Terms of Service</a> and <a href="/privacy#en">Privacy Policy</a>.</p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="faixa">
+      <span>© 2026 Roviã Jackson de Lima · My Comerce</span>
+      <span class="grow"></span>
+      <a href="/">Início / Home</a>
+      <a href="/terms">Termos de Serviço / Terms of Service</a>
+      <a href="/privacy">Política de Privacidade / Privacy Policy</a>
+    </div>
+  </footer>
+</body>
+</html>
